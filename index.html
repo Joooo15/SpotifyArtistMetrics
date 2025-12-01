@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="table.css">
+    <script src="world.js" defer></script>
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aldrich&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..
+900&family=Jost:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Share+Tech&family=TikTok+Sans:opsz,wg
+ht@12..36,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="main">
+        <h1>Artist Metrics</h1>
+        <p>Enter two artists to compare their stats</p>
+        <section id="addArea_section">
+            <div id="addArea">
+            <div id="artist_one">
+                <h3>Artist One:</h3>
+                <input type="text" id="artist_one_text_field" placeholder="Enter Artist Here">
+            </div>
+            <div id="artist_two">
+                <h3>Artist Two:</h3>
+                <input type="text" id="artist_two_text_field" placeholder="Enter Artist Here">
+            </div>
+            <div id="compare">
+                <button id="compare">Compare</button>
+            </div>
+            </div>
+            </section>
+            <span id="error_message"></span>
+        <section id="table_section">
+      
+<table>
+  <thead>
+    <tr id="img">
+      <th scope="col"></th>
+      <th scope="col"><img src="noProfile-removebg-preview.png" id="artist_one_img"></th>
+      <th scope="col"><img src="noProfile-removebg-preview.png" id="artist_two_img"></th>
+    </tr>
+
+
+
+    <tr id="Artist_names">
+      <th scope="col"></th>
+      <th scope="col" class="artist_row"><span id="artist_one_name"></span></th>
+      <th scope="col" class="artist_row"><span id="artist_two_name"></span></th>
+    </tr>
+
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Genre</th>
+      <td><span id="artist_one_genre">Not Listed</span></td>
+      <td><span id="artist_two_genre">Not Listed</span></td>
+    </tr>
+    <tr>
+      <th scope="row">Popularity</th>
+      <td><span id="artist_one_popularity">0</span></td>
+      <td><span id="artist_two_popularity">0</span></td>
+    
+    </tr>
+    <tr>
+      <th scope="row">Followers</th>
+      <td><span id="artist_one_followers">0</span></td>
+      <td><span id="artist_two_followers">0</span></td>
+    
+    </tr>
+    <tr>
+      <th scope="row">Spotify Link</th>
+      <td><a id="artist_one_link" href="#">Here</a></td>
+      <td><a id="artist_two_link" href="#">Here</a></td>
+ 
+    </tr>
+    </tr>
+ 
+  </tbody>
+  <!-- <tfoot>
+    <tr>
+      <th scope="row" colspan="2">Total albums</th>
+      <td colspan="2">77</td>
+    </tr>
+  </tfoot> -->
+</table>
+            </section>
+        </div>
+    </div>
+
+</body>
+</html>

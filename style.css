@@ -1,0 +1,116 @@
+/* @media (min-width: 48.0001rem) { */
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Share+Tech&display=swap');
+
+body {
+     font-family: "Tiktok Sans", sans-serif;
+     background-color: rgb(231, 250, 255);
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: rgb(36, 33, 33);
+        color: white;
+    }
+}
+
+a {
+    position: relative;
+    z-index: 10;
+    color:aqua;
+}
+
+
+#main {
+    text-align: center;
+}
+
+#addArea {
+    display: flex;
+}
+
+
+#addArea_section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#artist_one {
+    display: flex;
+    gap: 0.37rem;
+    margin-bottom: -1rem;
+    margin: auto;
+    margin-right: 1rem;
+}
+
+#artist_two {
+    display: flex;
+    gap: 0.67rem;
+    margin-right: 1rem;
+}
+
+#artist_one_text_field, #artist_two_text_field
+{
+    width: 9rem;
+    height: 1.5rem;
+    margin: auto;
+}
+
+#compare {
+    width: 7rem;
+    height: 2rem;
+    margin: auto;
+    background-color:rgb(160, 223, 137);
+    border: none;
+}
+
+#artist_one_img, #artist_two_img {
+    max-width: 8.1rem;
+    max-height: 8.1rem;
+}
+
+@media (max-width: 48rem) {
+/* CSS rules for devices smaller than tablets */
+    body {
+        font-family: "Tiktok Sans", sans-serif;
+    }
+
+    #main {
+        text-align: center;
+    }
+
+    #artist_one_img, #artist_two_img {
+        max-width: 5.1rem;
+        max-height: 5.1rem;
+    }
+
+    #addArea {
+        display: block;
+    }
+
+    #addArea_section {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #artist_one {
+        display: flex;
+        gap: 0.67rem;
+        margin-bottom: -1rem;
+    }
+
+   #artist_two {
+        display: flex;
+        gap: 0.67rem;
+    }
+
+    #artist_one_text_field, #artist_two_text_field
+    {
+        width: 9rem;
+        height: 1.5rem;
+        margin: auto;
+    }
+
+}
